@@ -1,2 +1,1 @@
-Hallo
-neue Zeile in Feature
+Version vom Feature
